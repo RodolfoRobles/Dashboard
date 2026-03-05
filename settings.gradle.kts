@@ -24,3 +24,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "dashboard"
 include(":app")
+include(":core-ui")
+include(":feature-circle")
+include(":feature-square")
+include(":feature-triangle")
+include(":feature-cross")
